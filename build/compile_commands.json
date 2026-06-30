@@ -1,14 +1,86 @@
 [
 {
   "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
-  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -g -o CMakeFiles/breakout.dir/src/main.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/main.cpp",
-  "file": "/home/user/Documents/personalRepo/projects/breakout/src/main.cpp",
-  "output": "/home/user/Documents/personalRepo/projects/breakout/build/CMakeFiles/breakout.dir/src/main.cpp.o"
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/program.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/program.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/program.cpp",
+  "output": "CMakeFiles/breakout.dir/src/program.cpp.o"
 },
 {
   "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
-  "command": "/usr/bin/gcc -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -g -o CMakeFiles/breakout.dir/src/glad.c.o -c /home/user/Documents/personalRepo/projects/breakout/src/glad.c",
+  "command": "/usr/bin/gcc -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/glad.c.o -c /home/user/Documents/personalRepo/projects/breakout/src/glad.c",
   "file": "/home/user/Documents/personalRepo/projects/breakout/src/glad.c",
-  "output": "/home/user/Documents/personalRepo/projects/breakout/build/CMakeFiles/breakout.dir/src/glad.c.o"
+  "output": "CMakeFiles/breakout.dir/src/glad.c.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/shader.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/shader.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/shader.cpp",
+  "output": "CMakeFiles/breakout.dir/src/shader.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/texture.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/texture.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/texture.cpp",
+  "output": "CMakeFiles/breakout.dir/src/texture.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/resource_manager.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/resource_manager.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/resource_manager.cpp",
+  "output": "CMakeFiles/breakout.dir/src/resource_manager.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/stb_image.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/stb_image.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/stb_image.cpp",
+  "output": "CMakeFiles/breakout.dir/src/stb_image.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/game.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/game.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/game.cpp",
+  "output": "CMakeFiles/breakout.dir/src/game.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/sprite_renderer.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/sprite_renderer.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/sprite_renderer.cpp",
+  "output": "CMakeFiles/breakout.dir/src/sprite_renderer.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/game_object.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/game_object.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/game_object.cpp",
+  "output": "CMakeFiles/breakout.dir/src/game_object.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/game_level.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/game_level.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/game_level.cpp",
+  "output": "CMakeFiles/breakout.dir/src/game_level.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/ball_object.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/ball_object.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/ball_object.cpp",
+  "output": "CMakeFiles/breakout.dir/src/ball_object.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/particle_generator.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/particle_generator.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/particle_generator.cpp",
+  "output": "CMakeFiles/breakout.dir/src/particle_generator.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/post_processor.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/post_processor.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/post_processor.cpp",
+  "output": "CMakeFiles/breakout.dir/src/post_processor.cpp.o"
+},
+{
+  "directory": "/home/user/Documents/personalRepo/projects/breakout/build",
+  "command": "/usr/bin/g++ -I/home/user/glfw/include -I/home/user/Documents/personalRepo/projects/breakout/dependencies -I/home/user/Documents/personalRepo/projects/breakout/dependencies/glm -I/home/user/Documents/personalRepo/projects/breakout/dependencies/stb -I/usr/include/freetype2 -g -o CMakeFiles/breakout.dir/src/text_renderer.cpp.o -c /home/user/Documents/personalRepo/projects/breakout/src/text_renderer.cpp",
+  "file": "/home/user/Documents/personalRepo/projects/breakout/src/text_renderer.cpp",
+  "output": "CMakeFiles/breakout.dir/src/text_renderer.cpp.o"
 }
 ]

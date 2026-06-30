@@ -1,3 +1,28 @@
-# ninja log v7
-11	188	1782179016016330315	CMakeFiles/breakout.dir/src/glad.c.o	757c805ee65cf4c7
-11	381	1782179016014742586	CMakeFiles/breakout.dir/src/main.cpp.o	53675b88bdf3c0ca
+# ninja log v5
+1748	2921	1782789070700749780	CMakeFiles/breakout.dir/src/particle_generator.cpp.o	5884538d841fc0e0
+530	2389	1782789070168333798	CMakeFiles/breakout.dir/src/game_level.cpp.o	beb2d981132800be
+1630	3330	1782789071108619224	CMakeFiles/breakout.dir/src/ball_object.cpp.o	c547e4c88ba5401e
+527	2105	1782789069884208764	CMakeFiles/breakout.dir/src/game_object.cpp.o	fcce54b68d442444
+1045	1153	1782790355794390173	breakout	14fc02e4f0d0b6f3
+51	1940	1782789069718884151	CMakeFiles/breakout.dir/src/stb_image.cpp.o	a3d298f2c16f6c85
+51	2093	1782789069871474460	CMakeFiles/breakout.dir/src/resource_manager.cpp.o	bc59c0ed58e403e4
+1785	3054	1782789070833912477	CMakeFiles/breakout.dir/src/post_processor.cpp.o	1a29aa300d39dc35
+53	1748	1782789069523715769	CMakeFiles/breakout.dir/src/sprite_renderer.cpp.o	ae8c4d509cd10244
+51	530	1782789068303705610	CMakeFiles/breakout.dir/src/texture.cpp.o	2db6251432e5ec13
+2	1045	1782790355687597440	CMakeFiles/breakout.dir/src/game.cpp.o	48a630fd72ffc383
+108	1053	1782789857770041224	CMakeFiles/breakout.dir/src/text_renderer.cpp.o	be8fb9341fdc98e
+50	527	1782789068303705610	CMakeFiles/breakout.dir/src/glad.c.o	cba45aa79395660b
+51	1785	1782789069562817051	CMakeFiles/breakout.dir/src/shader.cpp.o	f8c8df670c79ac4c
+50	1623	1782789069402313531	CMakeFiles/breakout.dir/src/program.cpp.o	7579fe53d0d6bde0
+3	1271	1782791133515690158	CMakeFiles/breakout.dir/src/game.cpp.o	48a630fd72ffc383
+1289	1573	1782791133816630516	breakout	14fc02e4f0d0b6f3
+3	1225	1782791210992230206	CMakeFiles/breakout.dir/src/game.cpp.o	48a630fd72ffc383
+1225	1348	1782791211114483444	breakout	14fc02e4f0d0b6f3
+47	1530	1782791401259009497	CMakeFiles/breakout.dir/src/game.cpp.o	48a630fd72ffc383
+1530	1754	1782791401482560395	breakout	14fc02e4f0d0b6f3
+2	2194	1782791585831229762	CMakeFiles/breakout.dir/src/game.cpp.o	48a630fd72ffc383
+2194	3545	1782791587176097782	breakout	14fc02e4f0d0b6f3
+2	1117	1782791761803087134	CMakeFiles/breakout.dir/src/text_renderer.cpp.o	be8fb9341fdc98e
+1117	1255	1782791761940650824	breakout	14fc02e4f0d0b6f3
+3	881	1782791932033677428	CMakeFiles/breakout.dir/src/program.cpp.o	7579fe53d0d6bde0
+881	1036	1782791932182967739	breakout	14fc02e4f0d0b6f3
